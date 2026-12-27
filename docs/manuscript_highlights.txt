@@ -1,5 +1,0 @@
-• Feasible hydrogen supply envelopes define the grid/off-grid transition.
-• Grid+PV yields 9.62 USD/kg; the off-grid hybrid yields 12.74 USD/kg.
-• Zero-distance grid cost parity is bracketed by 0.21–0.22 USD/kWh.
-• A 10 kg CO₂/kg H₂ ceiling reduces H-BED from 73.89 to 21.21 km.
-• Connection burdens move the 25 kUSD/km parity distance to 62.54 km.
