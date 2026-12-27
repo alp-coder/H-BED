@@ -100,6 +100,15 @@ The PV and wind profiles correspond to 40.0549886° N, 26.9278292° E in Çanakk
 
 ## Citation and licenses
 
-Please cite the associated article and the archival software release. See `CITATION.cff`. Add the final repository URL, Zenodo DOI and publication citation once assigned. The proposed software license is BSD-3-Clause; it is subject to author/coauthor approval before public release. Third-party resource data retain their own attribution and license; see [data licensing](DATA_LICENSE.md). The code license does not relicense third-party materials.
+Please cite the associated article and the archived H-BED
+computational reproducibility pipeline.
 
-For the publication workflow see [release instructions](docs/release.md). No public repository or DOI has been created by this preparation step.
+- GitHub: https://github.com/alp-coder/H-BED
+- Release: https://github.com/alp-coder/H-BED/releases/tag/v1.0.0
+- Zenodo: https://doi.org/10.5281/zenodo.25692594
+
+See CITATION.cff for citation information.
+
+The software license is BSD-3-Clause, as specified in LICENSE.
+Third-party resource data retain their original attribution and
+license terms; see DATA_LICENSE.md.
