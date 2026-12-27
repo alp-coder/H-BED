@@ -3,6 +3,8 @@ message: "If you use H-BED, please cite the associated article and the archived 
 title: "Hydrogen Break-Even Distance (H-BED): Computational Reproducibility Pipeline"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25692594
+repository-code: https://github.com/alp-coder/H-BED
 authors:
   - family-names: Demirci
     given-names: Alpaslan
