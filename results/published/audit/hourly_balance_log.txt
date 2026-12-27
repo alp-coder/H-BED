@@ -1,0 +1,26 @@
+100 {'service_hourly': 3.552713678800501e-15, 'H2_hourly': 1.7053025658242404e-13, 'tank_continuity': 0, 'battery_continuity': 0, 'AC_hourly': 1.3642420526593924e-12, 'battery_hourly': 1.4551915228366852e-11, 'demand_totals': 1.6007106751203537e-10, 'served_totals': 2.3283064365386963e-10, 'unmet_totals': 3.410605131648481e-12, 'terminal_h2': 4.0928080125013366e-07, 'terminal_batt': 0, 'LOHS': 0, 'grid_cost': 2.805609256029129e-08, 'co2': 5.2852556109428406e-08, 'LCOH': 7.105427357601002e-15}
+200 {'service_hourly': 3.552713678800501e-15, 'H2_hourly': 1.7053025658242404e-13, 'tank_continuity': 0, 'battery_continuity': 0, 'AC_hourly': 1.3642420526593924e-12, 'battery_hourly': 1.4551915228366852e-11, 'demand_totals': 1.6007106751203537e-10, 'served_totals': 2.3283064365386963e-10, 'unmet_totals': 3.410605131648481e-12, 'terminal_h2': 4.0928080125013366e-07, 'terminal_batt': 0, 'LOHS': 0, 'grid_cost': 3.888271749019623e-08, 'co2': 5.2852556109428406e-08, 'LCOH': 1.0658141036401503e-14}
+300 {'service_hourly': 3.552713678800504e-15, 'H2_hourly': 1.7053025658242404e-13, 'tank_continuity': 0, 'battery_continuity': 0, 'AC_hourly': 3.637978807091713e-12, 'battery_hourly': 2.1827872842550278e-11, 'demand_totals': 1.6007106751203537e-10, 'served_totals': 2.3283064365386963e-10, 'unmet_totals': 3.410605131648481e-12, 'terminal_h2': 4.0928080125013366e-07, 'terminal_batt': 0, 'LOHS': 0, 'grid_cost': 3.888271749019623e-08, 'co2': 5.3783878684043884e-08, 'LCOH': 1.4210854715202004e-14}
+PASS 338 {'service_hourly': 3.552713678800504e-15, 'H2_hourly': 1.7053025658242404e-13, 'tank_continuity': 0, 'battery_continuity': 0, 'AC_hourly': 3.637978807091713e-12, 'battery_hourly': 2.1827872842550278e-11, 'demand_totals': 1.6007106751203537e-10, 'served_totals': 2.3283064365386963e-10, 'unmet_totals': 3.410605131648481e-12, 'terminal_h2': 4.0928080125013366e-07, 'terminal_batt': 0, 'LOHS': 0, 'grid_cost': 3.888271749019623e-08, 'co2': 5.3783878684043884e-08, 'LCOH': 1.4210854715202004e-14}
+{
+  "cases": 338,
+  "hourly_rows": 2960880,
+  "max_absolute_residuals": {
+    "service_hourly": 3.552713678800504e-15,
+    "H2_hourly": 1.7053025658242404e-13,
+    "tank_continuity": 0,
+    "battery_continuity": 0,
+    "AC_hourly": 3.637978807091713e-12,
+    "battery_hourly": 2.1827872842550278e-11,
+    "demand_totals": 1.6007106751203537e-10,
+    "served_totals": 2.3283064365386963e-10,
+    "unmet_totals": 3.410605131648481e-12,
+    "terminal_h2": 4.0928080125013366e-07,
+    "terminal_batt": 0,
+    "LOHS": 0,
+    "grid_cost": 3.888271749019623e-08,
+    "co2": 5.3783878684043884e-08,
+    "LCOH": 1.4210854715202004e-14
+  },
+  "status": "PASS"
+}

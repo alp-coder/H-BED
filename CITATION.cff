@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use H-BED, please cite the associated article and the archived software release."
+title: "Hydrogen Break-Even Distance (H-BED): Computational Reproducibility Pipeline"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Demirci
+    given-names: Alpaslan
+  - family-names: Dagal
+    given-names: Idriss
+license: BSD-3-Clause
+keywords:
+  - hydrogen refueling station
+  - grid extension
+  - break-even distance
+  - techno-economic optimization
+  - renewable energy
+  - reproducible research

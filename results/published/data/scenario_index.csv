@@ -1,0 +1,643 @@
+group,condition,architecture,target_id,distance_km,loss_per_km,flat_price,description
+baseline,BASE,GRID_H2,af3531926a9e9d57adc5ff25,,,,Common 1% unmet/10 h LOHS; no outages; no extra connection costs
+baseline,BASE,GRID_PV_H2,05e47bdd02d462e20fcfcc60,,,,Common 1% unmet/10 h LOHS; no outages; no extra connection costs
+baseline,BASE,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Common 1% unmet/10 h LOHS; no outages; no extra connection costs
+baseline,BASE,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Common 1% unmet/10 h LOHS; no outages; no extra connection costs
+baseline,BASE,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Common 1% unmet/10 h LOHS; no outages; no extra connection costs
+baseline,BASE,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Common 1% unmet/10 h LOHS; no outages; no extra connection costs
+economic,ECONOMIC_ONLY,GRID_H2,2e40ba7c772fae19411183e9,,,,Annual unmet requirement retained; only hourly LOHS limit relaxed for cost reference
+economic,ECONOMIC_ONLY,GRID_PV_H2,8b4dffe231e6bb2e207da47c,,,,Annual unmet requirement retained; only hourly LOHS limit relaxed for cost reference
+economic,ECONOMIC_ONLY,OFFGRID_PV_BESS_H2,efbc3ef62613ea3ee2a67914,,,,Annual unmet requirement retained; only hourly LOHS limit relaxed for cost reference
+economic,ECONOMIC_ONLY,OFFGRID_PV_WT_BESS_H2,2bdb80b089df8333c8e03805,,,,Annual unmet requirement retained; only hourly LOHS limit relaxed for cost reference
+economic,ECONOMIC_ONLY,OFFGRID_PV_BESS_DG_H2,cc39eab67eafae01004a8e53,,,,Annual unmet requirement retained; only hourly LOHS limit relaxed for cost reference
+economic,ECONOMIC_ONLY,OFFGRID_PV_WT_BESS_DG_H2,dbfe7bbd592554ed2ea72905,,,,Annual unmet requirement retained; only hourly LOHS limit relaxed for cost reference
+reliability,LOHS_5H,GRID_H2,0d3c6bb7483699b02212483b,,,,
+reliability,LOHS_5H,GRID_PV_H2,d4429017436846f5efda84aa,,,,
+reliability,LOHS_5H,OFFGRID_PV_BESS_H2,0416c22a7c83394a83c7e6ec,,,,
+reliability,LOHS_5H,OFFGRID_PV_WT_BESS_H2,742c8142c4ca597aa53e84a6,,,,
+reliability,LOHS_5H,OFFGRID_PV_BESS_DG_H2,dd092669abd19afe0b27ba88,,,,
+reliability,LOHS_5H,OFFGRID_PV_WT_BESS_DG_H2,28aa1258f598514f9c39f7e6,,,,
+reliability,LOHS_25H,GRID_H2,f1e8f17c523dd6450c6cad23,,,,
+reliability,LOHS_25H,GRID_PV_H2,a1c427704de9de958a1ac49c,,,,
+reliability,LOHS_25H,OFFGRID_PV_BESS_H2,2c35eb3a20b33ad0a8b78bba,,,,
+reliability,LOHS_25H,OFFGRID_PV_WT_BESS_H2,e94728a87d1600e22269c34c,,,,
+reliability,LOHS_25H,OFFGRID_PV_BESS_DG_H2,c87065584bec08113ecc9cec,,,,
+reliability,LOHS_25H,OFFGRID_PV_WT_BESS_DG_H2,0a82a1bdcdc6aedc33751306,,,,
+reliability,LOHS_50H,GRID_H2,f4f8011fd9027ab29e749a94,,,,
+reliability,LOHS_50H,GRID_PV_H2,199c0daaad192cb99a72bd5d,,,,
+reliability,LOHS_50H,OFFGRID_PV_BESS_H2,be37dc1cec05eb67969660a8,,,,
+reliability,LOHS_50H,OFFGRID_PV_WT_BESS_H2,57860282f35d9d86e9357e88,,,,
+reliability,LOHS_50H,OFFGRID_PV_BESS_DG_H2,e6a34720c86ae65e9bc0c1ea,,,,
+reliability,LOHS_50H,OFFGRID_PV_WT_BESS_DG_H2,b57dba33b774f8081f2e3277,,,,
+reliability,UNMET_0.01PCT,GRID_H2,cb666dcd98282d83d6738cf2,,,,
+reliability,UNMET_0.01PCT,GRID_PV_H2,9db7ac65a2a8b2699495686e,,,,
+reliability,UNMET_0.01PCT,OFFGRID_PV_BESS_H2,dc61e03ebdcb8aa6dbf8211e,,,,
+reliability,UNMET_0.01PCT,OFFGRID_PV_WT_BESS_H2,a0b827edd2d1850c386f1b0c,,,,
+reliability,UNMET_0.01PCT,OFFGRID_PV_BESS_DG_H2,2c84dd9711ebaf300758a2df,,,,
+reliability,UNMET_0.01PCT,OFFGRID_PV_WT_BESS_DG_H2,d96058f89b26da5a82f573ab,,,,
+reliability,UNMET_0.1PCT,GRID_H2,7f69379e6049ad92881fcef3,,,,
+reliability,UNMET_0.1PCT,GRID_PV_H2,0ca425f265cc812a6791ff71,,,,
+reliability,UNMET_0.1PCT,OFFGRID_PV_BESS_H2,5cf78d9c57eeb4bf7c4747a0,,,,
+reliability,UNMET_0.1PCT,OFFGRID_PV_WT_BESS_H2,9a5faca507e4dfa42c086e00,,,,
+reliability,UNMET_0.1PCT,OFFGRID_PV_BESS_DG_H2,51fc323c8fc0b76178bee56e,,,,
+reliability,UNMET_0.1PCT,OFFGRID_PV_WT_BESS_DG_H2,46a5e7867334201534c5a6f6,,,,
+reliability,UNMET_0.5PCT,GRID_H2,e5d7fd75e367166fc455133d,,,,
+reliability,UNMET_0.5PCT,GRID_PV_H2,ba78f5051e4b850c2d314701,,,,
+reliability,UNMET_0.5PCT,OFFGRID_PV_BESS_H2,9f9d87cc8f0064c6db116939,,,,
+reliability,UNMET_0.5PCT,OFFGRID_PV_WT_BESS_H2,17df6fc5b4f6c627940561d1,,,,
+reliability,UNMET_0.5PCT,OFFGRID_PV_BESS_DG_H2,8491ece3e06b05d40530399e,,,,
+reliability,UNMET_0.5PCT,OFFGRID_PV_WT_BESS_DG_H2,aa31247e48b02c495c8a3e55,,,,
+outage,OUTAGE_5H_DISPERSED,GRID_H2,07f54449c6b7d2aabaeb7ccb,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_5H_DISPERSED,GRID_PV_H2,8d426214e1b9ffa2aeec4e88,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_5H_DISPERSED,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_5H_DISPERSED,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_5H_DISPERSED,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_5H_DISPERSED,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_5H_BLOCK,GRID_H2,00e069cda451232f304cf823,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_5H_BLOCK,GRID_PV_H2,fa3ffca813a99ba96eb5e815,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_5H_BLOCK,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_5H_BLOCK,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_5H_BLOCK,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_5H_BLOCK,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_DISPERSED,GRID_H2,6a1c9885adc359a29f1f1ef7,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_DISPERSED,GRID_PV_H2,7ac180196ae745232927e4be,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_DISPERSED,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_DISPERSED,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_DISPERSED,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_DISPERSED,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_BLOCK,GRID_H2,810dca7c266b6ae4b002ba80,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_BLOCK,GRID_PV_H2,e04e450b21ba2beaa20d5854,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_BLOCK,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_BLOCK,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_BLOCK,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_10H_BLOCK,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_DISPERSED,GRID_H2,38b66d5b7b79c5d4b968fff9,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_DISPERSED,GRID_PV_H2,2051f6a0d78c3f4974ceebbc,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_DISPERSED,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_DISPERSED,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_DISPERSED,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_DISPERSED,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_BLOCK,GRID_H2,7e70f8278038fb0f2a8ce8d0,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_BLOCK,GRID_PV_H2,ca4fc5499ee641ca3b7aaf11,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_BLOCK,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_BLOCK,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_BLOCK,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_25H_BLOCK,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_DISPERSED,GRID_H2,c51ee1ff8d582f9e92ebc4ca,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_DISPERSED,GRID_PV_H2,e4ddc72d8c4a5944c81a6391,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_DISPERSED,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_DISPERSED,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_DISPERSED,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_DISPERSED,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_BLOCK,GRID_H2,81c70df10ab4318f6bfe0148,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_BLOCK,GRID_PV_H2,d5dc57f8f2c31f38df4a905b,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_BLOCK,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_BLOCK,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_BLOCK,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic scenario; shared availability mask for grid architectures
+outage,OUTAGE_50H_BLOCK,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic scenario; shared availability mask for grid architectures
+outage_timing,OUTAGE_10H_DISPERSED_SEED43,GRID_H2,e352a7b0675b6efcf4f0e4d9,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_DISPERSED_SEED43,GRID_PV_H2,da7c6a71d3f67c8f0b4880fe,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_DISPERSED_SEED43,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_DISPERSED_SEED43,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_DISPERSED_SEED43,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_DISPERSED_SEED43,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_DISPERSED_SEED44,GRID_H2,1a17dbf1e79e916daac091e3,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_DISPERSED_SEED44,GRID_PV_H2,6dd3e1b018d3014b37e1dc73,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_DISPERSED_SEED44,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_DISPERSED_SEED44,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_DISPERSED_SEED44,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_DISPERSED_SEED44,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED43,GRID_H2,f8de43e93fa11064a04efe97,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED43,GRID_PV_H2,e17f26923079f010e5bab02f,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED43,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED43,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED43,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED43,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED44,GRID_H2,1b5f468db0aceda97b46e227,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED44,GRID_PV_H2,7818349fb8b8cd68b652453c,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED44,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED44,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED44,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_SEED44,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED43,GRID_H2,c8e0846de77ee21c22c9a83a,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED43,GRID_PV_H2,f9d9ae5d5b381f23ce49b51f,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED43,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED43,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED43,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED43,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED44,GRID_H2,28211fdd6041d439d725db2a,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED44,GRID_PV_H2,b5bf57a6dcaf314913f8bac7,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED44,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED44,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED44,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_DISPERSED_SEED44,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED43,GRID_H2,5bcbbcacd5762c6d19d5d9a9,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED43,GRID_PV_H2,8170b747a554e2a5ccfbea1f,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED43,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED43,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED43,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED43,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED44,GRID_H2,2be13205b0812287df7e2ca7,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED44,GRID_PV_H2,40e0618a8ad35d51b06d4e1d,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED44,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED44,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED44,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_50H_BLOCK_SEED44,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Synthetic timing robustness; no field statistic claimed
+outage_timing,OUTAGE_10H_BLOCK_ISLAND_PV,GRID_H2,810dca7c266b6ae4b002ba80,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+outage_timing,OUTAGE_10H_BLOCK_ISLAND_PV,GRID_PV_H2,5e2617a5a2ef753bfa392840,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+outage_timing,OUTAGE_10H_BLOCK_ISLAND_PV,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+outage_timing,OUTAGE_10H_BLOCK_ISLAND_PV,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+outage_timing,OUTAGE_10H_BLOCK_ISLAND_PV,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+outage_timing,OUTAGE_10H_BLOCK_ISLAND_PV,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+outage_timing,OUTAGE_50H_BLOCK_ISLAND_PV,GRID_H2,81c70df10ab4318f6bfe0148,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+outage_timing,OUTAGE_50H_BLOCK_ISLAND_PV,GRID_PV_H2,ffa411e51ab35af959d7004d,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+outage_timing,OUTAGE_50H_BLOCK_ISLAND_PV,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+outage_timing,OUTAGE_50H_BLOCK_ISLAND_PV,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+outage_timing,OUTAGE_50H_BLOCK_ISLAND_PV,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+outage_timing,OUTAGE_50H_BLOCK_ISLAND_PV,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Hypothetical island-capable PV counterfactual; islanding equipment not priced
+price,PRICE_0.15,GRID_H2,55a793a37300006e0a694109,,,0.15,
+price,PRICE_0.15,GRID_PV_H2,5c2f1ee30199a81162c516f7,,,0.15,
+price,PRICE_0.15,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.15,
+price,PRICE_0.15,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.15,
+price,PRICE_0.15,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.15,
+price,PRICE_0.15,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.15,
+price,PRICE_0.20,GRID_H2,cf2cdfd3508a4b4c6323c6b2,,,0.2,
+price,PRICE_0.20,GRID_PV_H2,2e0f0a70bd4c6da428451791,,,0.2,
+price,PRICE_0.20,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.2,
+price,PRICE_0.20,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.2,
+price,PRICE_0.20,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.2,
+price,PRICE_0.20,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.2,
+price,PRICE_0.21,GRID_H2,086e04049dc3cb834cdcb65b,,,0.21,
+price,PRICE_0.21,GRID_PV_H2,bcb673a106ba119c23d79969,,,0.21,
+price,PRICE_0.21,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.21,
+price,PRICE_0.21,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.21,
+price,PRICE_0.21,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.21,
+price,PRICE_0.21,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.21,
+price,PRICE_0.22,GRID_H2,8643eedc8d18d112fb9cab08,,,0.22,
+price,PRICE_0.22,GRID_PV_H2,90763561cfc7c92b962bf599,,,0.22,
+price,PRICE_0.22,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.22,
+price,PRICE_0.22,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.22,
+price,PRICE_0.22,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.22,
+price,PRICE_0.22,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.22,
+price,PRICE_0.23,GRID_H2,402065bd09ae66b0c0349cbb,,,0.23,
+price,PRICE_0.23,GRID_PV_H2,50d7b0ae1c8ac430c0cd6598,,,0.23,
+price,PRICE_0.23,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.23,
+price,PRICE_0.23,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.23,
+price,PRICE_0.23,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.23,
+price,PRICE_0.23,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.23,
+price,PRICE_0.24,GRID_H2,00ae49106927e2441fdaf633,,,0.24,
+price,PRICE_0.24,GRID_PV_H2,cb4301a73fcf9abe3a1e0949,,,0.24,
+price,PRICE_0.24,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.24,
+price,PRICE_0.24,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.24,
+price,PRICE_0.24,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.24,
+price,PRICE_0.24,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.24,
+price,PRICE_0.25,GRID_H2,66545ef70ece44ad401b5f7f,,,0.25,
+price,PRICE_0.25,GRID_PV_H2,0eda71b6fa570d1b47ae7c9b,,,0.25,
+price,PRICE_0.25,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.25,
+price,PRICE_0.25,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.25,
+price,PRICE_0.25,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.25,
+price,PRICE_0.25,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.25,
+price,PRICE_0.30,GRID_H2,430a34425f0c214751ace35b,,,0.3,
+price,PRICE_0.30,GRID_PV_H2,7f441c76a666f852a51524fd,,,0.3,
+price,PRICE_0.30,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.3,
+price,PRICE_0.30,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.3,
+price,PRICE_0.30,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.3,
+price,PRICE_0.30,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.3,
+price,PRICE_0.35,GRID_H2,fe7751aff40c4335cfe798aa,,,0.35,
+price,PRICE_0.35,GRID_PV_H2,9ac3fb79b144a263425d1f76,,,0.35,
+price,PRICE_0.35,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.35,
+price,PRICE_0.35,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.35,
+price,PRICE_0.35,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.35,
+price,PRICE_0.35,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.35,
+price,PRICE_0.45,GRID_H2,6da9adab01e89a659e77043d,,,0.45,
+price,PRICE_0.45,GRID_PV_H2,48782990a89512d1f9241a79,,,0.45,
+price,PRICE_0.45,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.45,
+price,PRICE_0.45,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.45,
+price,PRICE_0.45,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.45,
+price,PRICE_0.45,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.45,
+discount,DR_4,GRID_H2,2179778b72630283417f4217,,,,
+discount,DR_4,GRID_PV_H2,e1d9957a7fbcdbbabc22d467,,,,
+discount,DR_4,OFFGRID_PV_BESS_H2,a239c9396330f0fa067a5f43,,,,
+discount,DR_4,OFFGRID_PV_WT_BESS_H2,9ffc150141c18c18beed2fd8,,,,
+discount,DR_4,OFFGRID_PV_BESS_DG_H2,29684d463216497e0273f41c,,,,
+discount,DR_4,OFFGRID_PV_WT_BESS_DG_H2,9a7b9217698e05618f2c6635,,,,
+discount,DR_8,GRID_H2,500386b93b608c97b343aa75,,,,
+discount,DR_8,GRID_PV_H2,0adecb64ce05ef9b7b693cb7,,,,
+discount,DR_8,OFFGRID_PV_BESS_H2,4475f792d0adee91743acded,,,,
+discount,DR_8,OFFGRID_PV_WT_BESS_H2,439ee2d0d0f3e13ead295142,,,,
+discount,DR_8,OFFGRID_PV_BESS_DG_H2,7b65e6da34f5e1ee7738cded,,,,
+discount,DR_8,OFFGRID_PV_WT_BESS_DG_H2,15e8388b0cc247129c554ecc,,,,
+discount,DR_10,GRID_H2,2bfb441dedc30741e207b3ef,,,,
+discount,DR_10,GRID_PV_H2,8e5008adcfe6111c6112c34f,,,,
+discount,DR_10,OFFGRID_PV_BESS_H2,e3965b5e1ea001894f51d6f0,,,,
+discount,DR_10,OFFGRID_PV_WT_BESS_H2,ed853eb33aa830821934911d,,,,
+discount,DR_10,OFFGRID_PV_BESS_DG_H2,0cba0308a6ee1d46fcf64e1b,,,,
+discount,DR_10,OFFGRID_PV_WT_BESS_DG_H2,2c384a3e0103083bc7dab904,,,,
+discount,DR_12,GRID_H2,077013d3340820b7d042b985,,,,
+discount,DR_12,GRID_PV_H2,72b86fa7a097508f2214deec,,,,
+discount,DR_12,OFFGRID_PV_BESS_H2,10937274bff6728a08c9d717,,,,
+discount,DR_12,OFFGRID_PV_WT_BESS_H2,0d9919afd3142c91e1559844,,,,
+discount,DR_12,OFFGRID_PV_BESS_DG_H2,8fb3b7e8144122db1095344a,,,,
+discount,DR_12,OFFGRID_PV_WT_BESS_DG_H2,a238ff93b62ca86c53ddf271,,,,
+technology,ELZ_MINUS20,GRID_H2,cad437ae555e442d951c79f1,,,,
+technology,ELZ_MINUS20,GRID_PV_H2,0101ddedf6acb79b61a168df,,,,
+technology,ELZ_MINUS20,OFFGRID_PV_BESS_H2,cec8ee54975d19337f2f9805,,,,
+technology,ELZ_MINUS20,OFFGRID_PV_WT_BESS_H2,ef7ea08a336c77ea9d431470,,,,
+technology,ELZ_MINUS20,OFFGRID_PV_BESS_DG_H2,81692d1ecd0822c18066cad2,,,,
+technology,ELZ_MINUS20,OFFGRID_PV_WT_BESS_DG_H2,3fdff9f9beacfcc90ecea4bb,,,,
+technology,ELZ_MINUS40,GRID_H2,5c17dd621bd8abb6e02ecd43,,,,
+technology,ELZ_MINUS40,GRID_PV_H2,a9d09a7ef2fdba6a814f2e05,,,,
+technology,ELZ_MINUS40,OFFGRID_PV_BESS_H2,b7eaa823cb16d2b1a30f9ace,,,,
+technology,ELZ_MINUS40,OFFGRID_PV_WT_BESS_H2,c825554f2a8b3536f0f7816f,,,,
+technology,ELZ_MINUS40,OFFGRID_PV_BESS_DG_H2,62e9edc89929fcf269ae2512,,,,
+technology,ELZ_MINUS40,OFFGRID_PV_WT_BESS_DG_H2,c4ed75d1ca77b84cfce1a9f1,,,,
+technology,PV_MINUS20,GRID_H2,af3531926a9e9d57adc5ff25,,,,
+technology,PV_MINUS20,GRID_PV_H2,b4c677ebc387d1191070db92,,,,
+technology,PV_MINUS20,OFFGRID_PV_BESS_H2,2776e67de0ff9e620c642d47,,,,
+technology,PV_MINUS20,OFFGRID_PV_WT_BESS_H2,7adc8e254bf8f89ab79edbe9,,,,
+technology,PV_MINUS20,OFFGRID_PV_BESS_DG_H2,43578def47a7f537fb4ac006,,,,
+technology,PV_MINUS20,OFFGRID_PV_WT_BESS_DG_H2,58bd7e3f1d1adc4ccd2fa1b8,,,,
+technology,BESS_MINUS20,GRID_H2,af3531926a9e9d57adc5ff25,,,,
+technology,BESS_MINUS20,GRID_PV_H2,05e47bdd02d462e20fcfcc60,,,,
+technology,BESS_MINUS20,OFFGRID_PV_BESS_H2,3885bd0d4e61cae426a74338,,,,
+technology,BESS_MINUS20,OFFGRID_PV_WT_BESS_H2,c9a5f23d9423177786e67341,,,,
+technology,BESS_MINUS20,OFFGRID_PV_BESS_DG_H2,b36b3cc0f5571e11d8e3966f,,,,
+technology,BESS_MINUS20,OFFGRID_PV_WT_BESS_DG_H2,7061937fbc0a7dd5242efbd4,,,,
+technology,FUTURE_COMBINED,GRID_H2,5c17dd621bd8abb6e02ecd43,,,,
+technology,FUTURE_COMBINED,GRID_PV_H2,96c1fccf2b35623170f7ffb4,,,,
+technology,FUTURE_COMBINED,OFFGRID_PV_BESS_H2,edda3d409db31d5de5d357b1,,,,
+technology,FUTURE_COMBINED,OFFGRID_PV_WT_BESS_H2,4d1114c568fd11b3093d4a4b,,,,
+technology,FUTURE_COMBINED,OFFGRID_PV_BESS_DG_H2,e1d23dc9099ad7b1b23ac5b2,,,,
+technology,FUTURE_COMBINED,OFFGRID_PV_WT_BESS_DG_H2,dc946ee76563283c75335b6b,,,,
+connection,FIXED_50K,GRID_H2,bb96b47f0269f845d2017a9e,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_50K,GRID_PV_H2,c586a2ee647ea34175f9fd98,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_50K,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_50K,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_50K,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_50K,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_100K,GRID_H2,f30ef62ea2626e7b41dd519d,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_100K,GRID_PV_H2,feb6ffd10bffd7a13f502354,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_100K,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_100K,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_100K,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_100K,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_250K,GRID_H2,a547f10f57eac0900dd80044,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_250K,GRID_PV_H2,12563a3c524585964b61c05b,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_250K,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_250K,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_250K,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Illustrative fixed connection/permitting capex
+connection,FIXED_250K,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Illustrative fixed connection/permitting capex
+connection,TRANSFORMER_100,GRID_H2,c61625897364e847da186d32,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,TRANSFORMER_100,GRID_PV_H2,4f504400ed5dcabd7ccaacb7,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,TRANSFORMER_100,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,TRANSFORMER_100,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,TRANSFORMER_100,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,TRANSFORMER_100,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,TRANSFORMER_250,GRID_H2,b6b2fc74fa38a889890821aa,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,TRANSFORMER_250,GRID_PV_H2,4d6196f0620e2fe80bd9dc01,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,TRANSFORMER_250,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,TRANSFORMER_250,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,TRANSFORMER_250,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,TRANSFORMER_250,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,"Illustrative USD/kVA, includes dedicated transformer investment even at 0 km"
+connection,LOSS_2PCT,GRID_H2,816d8a79213473200b2c2ea8,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_2PCT,GRID_PV_H2,e3fde2c65f0307fd0c2698ca,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_2PCT,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_2PCT,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_2PCT,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_2PCT,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_5PCT,GRID_H2,71b7c31b3e638b5d58270421,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_5PCT,GRID_PV_H2,1a946fe722855146cfb19c71,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_5PCT,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_5PCT,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_5PCT,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_5PCT,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_10PCT,GRID_H2,24286c17116c3d455a5808f1,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_10PCT,GRID_PV_H2,88789f87e68f6dbbfda448aa,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_10PCT,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_10PCT,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_10PCT,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,LOSS_10PCT,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Illustrative total import loss fraction; NOT per-km loss or power-flow feasibility
+connection,CONNECTION_COMBINED,GRID_H2,f4eff6d416ec6a82c6d2b578,,,,Illustrative combined connection cost/loss scenario
+connection,CONNECTION_COMBINED,GRID_PV_H2,91df349b4c82f4f42f5619c6,,,,Illustrative combined connection cost/loss scenario
+connection,CONNECTION_COMBINED,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,Illustrative combined connection cost/loss scenario
+connection,CONNECTION_COMBINED,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,Illustrative combined connection cost/loss scenario
+connection,CONNECTION_COMBINED,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,,Illustrative combined connection cost/loss scenario
+connection,CONNECTION_COMBINED,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,,Illustrative combined connection cost/loss scenario
+distance_loss,LOSS_0.0002_D0,GRID_H2,af3531926a9e9d57adc5ff25,0.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D0,GRID_PV_H2,05e47bdd02d462e20fcfcc60,0.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D0,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,0.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D0,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,0.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D0,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,0.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D0,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,0.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D10,GRID_H2,cef42b98e229cbf99b54e63a,10.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D10,GRID_PV_H2,ddf00bb7b53b8dab4066f618,10.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D10,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,10.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D10,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,10.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D10,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,10.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D10,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,10.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D20,GRID_H2,12bc34856972217c94905fcc,20.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D20,GRID_PV_H2,14b4cc4479b64ce0a3a5de3a,20.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D20,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,20.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D20,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,20.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D20,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,20.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D20,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,20.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D40,GRID_H2,9670eae06f2313b95843a838,40.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D40,GRID_PV_H2,ec71309f0057d3e9acbb96d2,40.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D40,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,40.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D40,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,40.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D40,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,40.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D40,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,40.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D60,GRID_H2,a81433146d31eaf469697d66,60.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D60,GRID_PV_H2,032544750e6e170af61cfa3b,60.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D60,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,60.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D60,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,60.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D60,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,60.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D60,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,60.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D80,GRID_H2,1360caa57cbe1abe843e7025,80.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D80,GRID_PV_H2,b4b776b75d70513f58f1c3ae,80.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D80,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,80.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D80,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,80.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D80,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,80.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D80,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,80.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D100,GRID_H2,816d8a79213473200b2c2ea8,100.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D100,GRID_PV_H2,e3fde2c65f0307fd0c2698ca,100.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D100,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,100.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D100,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,100.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D100,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,100.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0002_D100,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,100.0,0.0002,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D0,GRID_H2,af3531926a9e9d57adc5ff25,0.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D0,GRID_PV_H2,05e47bdd02d462e20fcfcc60,0.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D0,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,0.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D0,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,0.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D0,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,0.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D0,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,0.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D10,GRID_H2,e554c97c47a2ac0044e6e915,10.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D10,GRID_PV_H2,6a21b2e982048ead3478352a,10.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D10,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,10.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D10,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,10.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D10,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,10.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D10,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,10.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D20,GRID_H2,cdc688dd2f46ba895a01efc1,20.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D20,GRID_PV_H2,ca43a85f7c5f77338c45d71e,20.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D20,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,20.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D20,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,20.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D20,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,20.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D20,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,20.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D40,GRID_H2,816d8a79213473200b2c2ea8,40.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D40,GRID_PV_H2,e3fde2c65f0307fd0c2698ca,40.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D40,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,40.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D40,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,40.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D40,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,40.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D40,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,40.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D60,GRID_H2,b77835a8dfa4f86cef83fdb4,60.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D60,GRID_PV_H2,f4caf9159a26762998920de1,60.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D60,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,60.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D60,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,60.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D60,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,60.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D60,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,60.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D80,GRID_H2,122237f23297953dfafcf1bd,80.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D80,GRID_PV_H2,2ec608c614a57df29b608588,80.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D80,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,80.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D80,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,80.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D80,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,80.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D80,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,80.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D100,GRID_H2,71b7c31b3e638b5d58270421,100.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D100,GRID_PV_H2,1a946fe722855146cfb19c71,100.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D100,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,100.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D100,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,100.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D100,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,100.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.0005_D100,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,100.0,0.0005,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D0,GRID_H2,af3531926a9e9d57adc5ff25,0.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D0,GRID_PV_H2,05e47bdd02d462e20fcfcc60,0.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D0,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,0.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D0,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,0.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D0,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,0.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D0,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,0.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D10,GRID_H2,cdc688dd2f46ba895a01efc1,10.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D10,GRID_PV_H2,ca43a85f7c5f77338c45d71e,10.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D10,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,10.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D10,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,10.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D10,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,10.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D10,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,10.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D20,GRID_H2,816d8a79213473200b2c2ea8,20.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D20,GRID_PV_H2,e3fde2c65f0307fd0c2698ca,20.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D20,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,20.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D20,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,20.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D20,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,20.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D20,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,20.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D40,GRID_H2,122237f23297953dfafcf1bd,40.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D40,GRID_PV_H2,2ec608c614a57df29b608588,40.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D40,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,40.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D40,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,40.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D40,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,40.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D40,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,40.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D60,GRID_H2,9112c7741deab7b21ea3b2a3,60.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D60,GRID_PV_H2,ffdda52e8dc6c8bbef088ba6,60.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D60,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,60.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D60,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,60.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D60,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,60.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D60,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,60.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D80,GRID_H2,0616f0e2fdbde7bb3468c83b,80.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D80,GRID_PV_H2,d3d0d88a15336a3a8cb39bc7,80.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D80,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,80.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D80,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,80.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D80,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,80.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D80,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,80.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D100,GRID_H2,24286c17116c3d455a5808f1,100.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D100,GRID_PV_H2,88789f87e68f6dbbfda448aa,100.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D100,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,100.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D100,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,100.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D100,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,100.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+distance_loss,LOSS_0.001_D100,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,100.0,0.001,,"Assumed distance-dependent import loss; reoptimized designs, sampled distances only"
+auxiliary,AUX_1.5,GRID_H2,a81fc77f7615431656f3cee6,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_1.5,GRID_PV_H2,245f4bb04cd53547603c95b1,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_1.5,OFFGRID_PV_BESS_H2,7cacebbf9f6cd8eab136b801,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_1.5,OFFGRID_PV_WT_BESS_H2,c30ff8cbe3646d4ff1196718,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_1.5,OFFGRID_PV_BESS_DG_H2,6386d79b6e52aeabe63ac547,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_1.5,OFFGRID_PV_WT_BESS_DG_H2,6134c75bbd5244627ad337b9,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_4,GRID_H2,88821d74b4ad544353ae3b6a,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_4,GRID_PV_H2,a2aa280295ced0fc8ccd0adb,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_4,OFFGRID_PV_BESS_H2,3247231870d4f999e4731001,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_4,OFFGRID_PV_WT_BESS_H2,98cf19d9597b68db54fa2da1,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_4,OFFGRID_PV_BESS_DG_H2,38af85335409267e0a4d5615,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_4,OFFGRID_PV_WT_BESS_DG_H2,1f33dba0d905e8ddb152bde9,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_6,GRID_H2,90df05c29d0915d4222b4a7d,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_6,GRID_PV_H2,1a1a00416f8027f44cd2803f,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_6,OFFGRID_PV_BESS_H2,28c5d41860d7ef5fc1adeb3d,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_6,OFFGRID_PV_WT_BESS_H2,631d08c80e99556f20b1ebaa,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_6,OFFGRID_PV_BESS_DG_H2,2f1d400704a984fa133f5fae,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+auxiliary,AUX_6,OFFGRID_PV_WT_BESS_DG_H2,780248c864502435390034a6,,,,"Energy sensitivity, not calibrated 350/700 bar scenarios"
+pressure,REFUEL_350BAR_ETA50,GRID_H2,29f1affc135e709839a18b19,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_350BAR_ETA50,GRID_PV_H2,c39c9bc7f6e2d0d6d3a416ca,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_350BAR_ETA50,OFFGRID_PV_BESS_H2,788c8b7f0b5eb77d1de7a891,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_350BAR_ETA50,OFFGRID_PV_WT_BESS_H2,35c30723308e67fd44bfcd4e,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_350BAR_ETA50,OFFGRID_PV_BESS_DG_H2,7248673215b069bbeb7300f7,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_350BAR_ETA50,OFFGRID_PV_WT_BESS_DG_H2,803f2ec86d70b80c039675f0,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_350BAR_ETA70,GRID_H2,3be46f58e0af9391812662b2,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_350BAR_ETA70,GRID_PV_H2,d739ce86f977e278ab22bf9c,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_350BAR_ETA70,OFFGRID_PV_BESS_H2,66770be41e94e57853b0c6af,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_350BAR_ETA70,OFFGRID_PV_WT_BESS_H2,9187d2292b860e81321ccfe3,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_350BAR_ETA70,OFFGRID_PV_BESS_DG_H2,7e7bc910651d61d325e0cf3f,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_350BAR_ETA70,OFFGRID_PV_WT_BESS_DG_H2,a8bc641f1f33014960f2f97b,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA50,GRID_H2,081e8f5b0af6381ce0272fc7,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA50,GRID_PV_H2,d1852c459ed9ad30f4e72ba7,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA50,OFFGRID_PV_BESS_H2,c9576b15fd612340c9702b04,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA50,OFFGRID_PV_WT_BESS_H2,12d83b0dbd9a36e1133f51df,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA50,OFFGRID_PV_BESS_DG_H2,901b7c20963e231f585dc57f,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA50,OFFGRID_PV_WT_BESS_DG_H2,31e114b2d718d883f968f0f5,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA70,GRID_H2,049ced2a95fa7f913883a305,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA70,GRID_PV_H2,fb5e1fe1702a2cbf73b4e7a0,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA70,OFFGRID_PV_BESS_H2,1a45bd94bfee173e36432ef9,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA70,OFFGRID_PV_WT_BESS_H2,5f4f96a2edc1cf9b91a97416,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA70,OFFGRID_PV_BESS_DG_H2,8bc46612fcb1fb2a3f5d03c3,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+pressure,REFUEL_700BAR_ETA70,OFFGRID_PV_WT_BESS_DG_H2,e5dfc7f9c6c9d5c3fc29982c,,,,"Illustrative isothermal ideal-gas compression with assumed efficiency; aggregate tank, no real-gas/transient model or pressure-specific CAPEX"
+storage,LP_80,GRID_H2,69c33c5c0fb3569b2543eac4,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_80,GRID_PV_H2,57a23aea2556437bdf97fcff,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_80,OFFGRID_PV_BESS_H2,4ff4cc6df941de539594371f,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_80,OFFGRID_PV_WT_BESS_H2,2972d21ea1165ab3defa630a,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_80,OFFGRID_PV_BESS_DG_H2,36bce61067f5c0b4612154bc,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_80,OFFGRID_PV_WT_BESS_DG_H2,1cd569f99e831922cceeefeb,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_40,GRID_H2,73f3d5a2e62cf3e85b2dc6ce,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_40,GRID_PV_H2,052a5ed3a11d033d5b4d38e7,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_40,OFFGRID_PV_BESS_H2,1d1fe63f46b922c4cc7caf6c,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_40,OFFGRID_PV_WT_BESS_H2,833c4636a1c2c122ead3d736,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_40,OFFGRID_PV_BESS_DG_H2,870d0a3d6e93f333f6e36f2a,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_40,OFFGRID_PV_WT_BESS_DG_H2,4288001483b2e4d157941f87,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_20,GRID_H2,0931fde66a7b13b670d8879d,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_20,GRID_PV_H2,169ae5f7a402b0891d2e53d8,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_20,OFFGRID_PV_BESS_H2,710c760831eca48c9c1dab12,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_20,OFFGRID_PV_WT_BESS_H2,b2abe95973ba4f4663e17b37,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_20,OFFGRID_PV_BESS_DG_H2,ad00446f3bb42328c59c7f12,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+storage,LP_20,OFFGRID_PV_WT_BESS_DG_H2,7d60d4bea72a3b745a4e9a71,,,,"LP/HP cost allocation sensitivity, not separate pressure states"
+emissions,CO2CAP_0,GRID_H2,388c247f133623b3098b01c2,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_0,GRID_PV_H2,c5d6a93cbe18dd8272277d2b,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_0,OFFGRID_PV_BESS_H2,d323a6a440d299795c983ea2,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_0,OFFGRID_PV_WT_BESS_H2,b62dbe3e3014a5f5a4911cb0,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_0,OFFGRID_PV_BESS_DG_H2,770c52cb48e8d2f12c1b65a4,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_0,OFFGRID_PV_WT_BESS_DG_H2,c264ea01aed25f2948a33c92,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_5,GRID_H2,ef9c9128d45b29cdd0415baa,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_5,GRID_PV_H2,f705767110b3ca25b9e95aa8,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_5,OFFGRID_PV_BESS_H2,12f4d129bd8c8a67d8e2a325,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_5,OFFGRID_PV_WT_BESS_H2,a20f602287d1ec15c5b9e9ad,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_5,OFFGRID_PV_BESS_DG_H2,c5341c735bc98de1a26b1d36,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_5,OFFGRID_PV_WT_BESS_DG_H2,6081e1e498008ac58cfe0701,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_10,GRID_H2,ad3beafe2eeb61d9ab653734,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_10,GRID_PV_H2,cbec0c98ea0956ec2f87af79,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_10,OFFGRID_PV_BESS_H2,d486e47cc483249011584720,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_10,OFFGRID_PV_WT_BESS_H2,25c08d22d2b2ae9e5210755f,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_10,OFFGRID_PV_BESS_DG_H2,06c6bf23f247346120d0a55d,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_10,OFFGRID_PV_WT_BESS_DG_H2,def64a9c6979da18c9477945,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_20,GRID_H2,2fb666d7164974962afe2ff6,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_20,GRID_PV_H2,c07c49e720af5616cbe0ffab,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_20,OFFGRID_PV_BESS_H2,b9c22301c45c677b4e207c8c,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_20,OFFGRID_PV_WT_BESS_H2,8ee572e61ff9ba8080417e00,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_20,OFFGRID_PV_BESS_DG_H2,8da0bbc3677265b4e8c4a68d,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_20,OFFGRID_PV_WT_BESS_DG_H2,17645eb750b25b7647b4c23e,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_30,GRID_H2,0753ae399976d92ef244954f,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_30,GRID_PV_H2,e9273a87be1f4913eca9ec17,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_30,OFFGRID_PV_BESS_H2,f043d45cecb77eb3c113c3fb,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_30,OFFGRID_PV_WT_BESS_H2,d3e44c812620b4309ecc4f47,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_30,OFFGRID_PV_BESS_DG_H2,fcb696a0036d4115662addf5,,,,Common operational CO2 intensity cap; no life-cycle emissions
+emissions,CO2CAP_30,OFFGRID_PV_WT_BESS_DG_H2,b0aa860657043b8824b427b1,,,,Common operational CO2 intensity cap; no life-cycle emissions
+diesel,DIESEL_0.80,GRID_H2,af3531926a9e9d57adc5ff25,,,,
+diesel,DIESEL_0.80,GRID_PV_H2,05e47bdd02d462e20fcfcc60,,,,
+diesel,DIESEL_0.80,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,
+diesel,DIESEL_0.80,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,
+diesel,DIESEL_0.80,OFFGRID_PV_BESS_DG_H2,205c3feb9816d70b179fbc7e,,,,
+diesel,DIESEL_0.80,OFFGRID_PV_WT_BESS_DG_H2,73698276b078120b23303e11,,,,
+diesel,DIESEL_1.60,GRID_H2,af3531926a9e9d57adc5ff25,,,,
+diesel,DIESEL_1.60,GRID_PV_H2,05e47bdd02d462e20fcfcc60,,,,
+diesel,DIESEL_1.60,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,
+diesel,DIESEL_1.60,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,
+diesel,DIESEL_1.60,OFFGRID_PV_BESS_DG_H2,297d647c81fee6358c2e26b3,,,,
+diesel,DIESEL_1.60,OFFGRID_PV_WT_BESS_DG_H2,b9601835761e78709d43bd92,,,,
+diesel,DIESEL_2.00,GRID_H2,af3531926a9e9d57adc5ff25,,,,
+diesel,DIESEL_2.00,GRID_PV_H2,05e47bdd02d462e20fcfcc60,,,,
+diesel,DIESEL_2.00,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,,
+diesel,DIESEL_2.00,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,,
+diesel,DIESEL_2.00,OFFGRID_PV_BESS_DG_H2,96ae4545cb25f0daf108faf7,,,,
+diesel,DIESEL_2.00,OFFGRID_PV_WT_BESS_DG_H2,305a9029aeabb354ad946292,,,,
+model_sensitivity,LEGACY_BOUNDS,GRID_H2,f84d8cce8c90b5e3fc99e8bc,,,,
+model_sensitivity,LEGACY_BOUNDS,GRID_PV_H2,3a5e4714bfbc5263f0218912,,,,
+model_sensitivity,LEGACY_BOUNDS,OFFGRID_PV_BESS_H2,870f7ce7be6bc663189efa3c,,,,
+model_sensitivity,LEGACY_BOUNDS,OFFGRID_PV_WT_BESS_H2,db641ece4e1aa9a84a0a39fd,,,,
+model_sensitivity,LEGACY_BOUNDS,OFFGRID_PV_BESS_DG_H2,1d5da5656435e19602e9a820,,,,
+model_sensitivity,LEGACY_BOUNDS,OFFGRID_PV_WT_BESS_DG_H2,bfd6348b5278f423b82c2635,,,,
+model_sensitivity,SALVAGE,GRID_H2,caaf9c5b1be9dbd1449ee2b0,,,,
+model_sensitivity,SALVAGE,GRID_PV_H2,9148af727e12cbfcd6eafc32,,,,
+model_sensitivity,SALVAGE,OFFGRID_PV_BESS_H2,ba9bf19ab798da393195d0d7,,,,
+model_sensitivity,SALVAGE,OFFGRID_PV_WT_BESS_H2,5d3aae9b7302eaf7d74b908c,,,,
+model_sensitivity,SALVAGE,OFFGRID_PV_BESS_DG_H2,954b5600858b05655ea85481,,,,
+model_sensitivity,SALVAGE,OFFGRID_PV_WT_BESS_DG_H2,8362296caf0f13df6718637f,,,,
+model_sensitivity,NO_CURTAIL_CAP,GRID_H2,af3531926a9e9d57adc5ff25,,,,
+model_sensitivity,NO_CURTAIL_CAP,GRID_PV_H2,05e47bdd02d462e20fcfcc60,,,,
+model_sensitivity,NO_CURTAIL_CAP,OFFGRID_PV_BESS_H2,3b21ca2993b612325378492b,,,,
+model_sensitivity,NO_CURTAIL_CAP,OFFGRID_PV_WT_BESS_H2,8d90eaff63a7560adc392ea8,,,,
+model_sensitivity,NO_CURTAIL_CAP,OFFGRID_PV_BESS_DG_H2,fdb7c4a9edf61f93c39aa480,,,,
+model_sensitivity,NO_CURTAIL_CAP,OFFGRID_PV_WT_BESS_DG_H2,bacfb02c4e463b0a06032408,,,,
+price,PRICE_0.2450,GRID_H2,a9e3b4b7e9b949ef77fdf787,,,0.245,Fine sampled price threshold refinement
+price,PRICE_0.2450,GRID_PV_H2,9d14d5a5ed8c77c3e7593bee,,,0.245,Fine sampled price threshold refinement
+price,PRICE_0.2450,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.245,Fine sampled price threshold refinement
+price,PRICE_0.2450,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.245,Fine sampled price threshold refinement
+price,PRICE_0.2450,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.245,Fine sampled price threshold refinement
+price,PRICE_0.2450,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.245,Fine sampled price threshold refinement
+price,PRICE_0.2490,GRID_H2,d890c4d01044ffe629c3d930,,,0.249,Fine sampled price threshold refinement
+price,PRICE_0.2490,GRID_PV_H2,a1c23b901629eff2cef570c8,,,0.249,Fine sampled price threshold refinement
+price,PRICE_0.2490,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.249,Fine sampled price threshold refinement
+price,PRICE_0.2490,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.249,Fine sampled price threshold refinement
+price,PRICE_0.2490,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.249,Fine sampled price threshold refinement
+price,PRICE_0.2490,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.249,Fine sampled price threshold refinement
+price,PRICE_0.2505,GRID_H2,2f54f390654409e6c342098a,,,0.2505,Fine sampled price threshold refinement
+price,PRICE_0.2505,GRID_PV_H2,8914883d7637c562093366c0,,,0.2505,Fine sampled price threshold refinement
+price,PRICE_0.2505,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.2505,Fine sampled price threshold refinement
+price,PRICE_0.2505,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.2505,Fine sampled price threshold refinement
+price,PRICE_0.2505,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.2505,Fine sampled price threshold refinement
+price,PRICE_0.2505,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.2505,Fine sampled price threshold refinement
+price,PRICE_0.2510,GRID_H2,e2f898d6c8c788cf0b92159c,,,0.251,Fine sampled price threshold refinement
+price,PRICE_0.2510,GRID_PV_H2,0d7749c490b12dfdd8f06e59,,,0.251,Fine sampled price threshold refinement
+price,PRICE_0.2510,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.251,Fine sampled price threshold refinement
+price,PRICE_0.2510,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.251,Fine sampled price threshold refinement
+price,PRICE_0.2510,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.251,Fine sampled price threshold refinement
+price,PRICE_0.2510,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.251,Fine sampled price threshold refinement
+price,PRICE_0.2520,GRID_H2,a1b0e670ada6cd9c3d455c62,,,0.252,Fine sampled price threshold refinement
+price,PRICE_0.2520,GRID_PV_H2,042fc76710954dea78d753a6,,,0.252,Fine sampled price threshold refinement
+price,PRICE_0.2520,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.252,Fine sampled price threshold refinement
+price,PRICE_0.2520,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.252,Fine sampled price threshold refinement
+price,PRICE_0.2520,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.252,Fine sampled price threshold refinement
+price,PRICE_0.2520,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.252,Fine sampled price threshold refinement
+price,PRICE_0.2550,GRID_H2,8605660fc819fb7809fee294,,,0.255,Fine sampled price threshold refinement
+price,PRICE_0.2550,GRID_PV_H2,a6d7d80c0bbdb00d8acb005a,,,0.255,Fine sampled price threshold refinement
+price,PRICE_0.2550,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.255,Fine sampled price threshold refinement
+price,PRICE_0.2550,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.255,Fine sampled price threshold refinement
+price,PRICE_0.2550,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.255,Fine sampled price threshold refinement
+price,PRICE_0.2550,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.255,Fine sampled price threshold refinement
+price,PRICE_0.2600,GRID_H2,ff0d6886a6f00458ddbd2366,,,0.26,Fine sampled price threshold refinement
+price,PRICE_0.2600,GRID_PV_H2,5cabceb58e8650fed8e67dfe,,,0.26,Fine sampled price threshold refinement
+price,PRICE_0.2600,OFFGRID_PV_BESS_H2,43b9a440c0ac27c8c4166dfd,,,0.26,Fine sampled price threshold refinement
+price,PRICE_0.2600,OFFGRID_PV_WT_BESS_H2,10a6d3bd80a933e709c1c34b,,,0.26,Fine sampled price threshold refinement
+price,PRICE_0.2600,OFFGRID_PV_BESS_DG_H2,27676228ed87d11359e0cdea,,,0.26,Fine sampled price threshold refinement
+price,PRICE_0.2600,OFFGRID_PV_WT_BESS_DG_H2,e7fcaf6c1104b4bd1608f000,,,0.26,Fine sampled price threshold refinement
+model_sensitivity,CF_MAX90,GRID_H2,172f84cdb72f3cf023b40baf,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CF_MAX90,GRID_PV_H2,21d4a94951dbaf2a4adc6ed2,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CF_MAX90,OFFGRID_PV_BESS_H2,d8221cac84201b5fa53962c0,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CF_MAX90,OFFGRID_PV_WT_BESS_H2,d4551b7c314dc9046f853e8e,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CF_MAX90,OFFGRID_PV_BESS_DG_H2,654f68ff1673a51af93e79fa,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CF_MAX90,OFFGRID_PV_WT_BESS_DG_H2,05e43ef525fdd37f98710d32,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CF_MAX100,GRID_H2,d809e9cf63f736319d91e969,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CF_MAX100,GRID_PV_H2,bce8910bca15903a2866fc80,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CF_MAX100,OFFGRID_PV_BESS_H2,bbcc90c50cfa472cab2f733c,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CF_MAX100,OFFGRID_PV_WT_BESS_H2,ad4a250355b8b68269cd2da4,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CF_MAX100,OFFGRID_PV_BESS_DG_H2,223c60922d3271d0d4bcaf22,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CF_MAX100,OFFGRID_PV_WT_BESS_DG_H2,551b1933809fbab0792f746b,,,,Sensitivity to assumed electrolyzer utilization ceiling
+model_sensitivity,CURTAIL_65PCT,GRID_H2,af3531926a9e9d57adc5ff25,,,,Sensitivity to assumed renewable curtailment ceiling
+model_sensitivity,CURTAIL_65PCT,GRID_PV_H2,05e47bdd02d462e20fcfcc60,,,,Sensitivity to assumed renewable curtailment ceiling
+model_sensitivity,CURTAIL_65PCT,OFFGRID_PV_BESS_H2,aa4334b93639752b4f18eac4,,,,Sensitivity to assumed renewable curtailment ceiling
+model_sensitivity,CURTAIL_65PCT,OFFGRID_PV_WT_BESS_H2,01305bff61d8ecec0ae246be,,,,Sensitivity to assumed renewable curtailment ceiling
+model_sensitivity,CURTAIL_65PCT,OFFGRID_PV_BESS_DG_H2,9f1b137b8f4db03b671241a0,,,,Sensitivity to assumed renewable curtailment ceiling
+model_sensitivity,CURTAIL_65PCT,OFFGRID_PV_WT_BESS_DG_H2,1e7fb0feaba4f89ed7a96ea2,,,,Sensitivity to assumed renewable curtailment ceiling
+model_sensitivity,CURTAIL_75PCT,GRID_H2,af3531926a9e9d57adc5ff25,,,,Sensitivity to assumed renewable curtailment ceiling
+model_sensitivity,CURTAIL_75PCT,GRID_PV_H2,05e47bdd02d462e20fcfcc60,,,,Sensitivity to assumed renewable curtailment ceiling
+model_sensitivity,CURTAIL_75PCT,OFFGRID_PV_BESS_H2,e46bc08ad82257253b9c2f9f,,,,Sensitivity to assumed renewable curtailment ceiling
+model_sensitivity,CURTAIL_75PCT,OFFGRID_PV_WT_BESS_H2,da4aa3b889a610fabf43bf8a,,,,Sensitivity to assumed renewable curtailment ceiling
+model_sensitivity,CURTAIL_75PCT,OFFGRID_PV_BESS_DG_H2,7624e9d712129f4b6f97d001,,,,Sensitivity to assumed renewable curtailment ceiling
+model_sensitivity,CURTAIL_75PCT,OFFGRID_PV_WT_BESS_DG_H2,2da10034e6ade09e40af54f2,,,,Sensitivity to assumed renewable curtailment ceiling

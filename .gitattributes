@@ -1,2 +1,4 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Preserve publication evidence and source hashes across Windows checkouts.
+* -text
+README.md text eol=lf
+README_TR.md text eol=lf

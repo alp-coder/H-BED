@@ -1,0 +1,51 @@
+{
+  "mode": "SMOKE_ONLY",
+  "engine": "native",
+  "population": 4,
+  "iterations": 2,
+  "baseline_cases": [
+    {
+      "architecture": "GRID_H2",
+      "physical_pass": true,
+      "cyclic_pass": true,
+      "completed": true,
+      "objective_evaluations": 12
+    },
+    {
+      "architecture": "GRID_PV_H2",
+      "physical_pass": true,
+      "cyclic_pass": true,
+      "completed": true,
+      "objective_evaluations": 12
+    },
+    {
+      "architecture": "OFFGRID_PV_BESS_H2",
+      "physical_pass": true,
+      "cyclic_pass": true,
+      "completed": true,
+      "objective_evaluations": 12
+    },
+    {
+      "architecture": "OFFGRID_PV_WT_BESS_H2",
+      "physical_pass": true,
+      "cyclic_pass": true,
+      "completed": true,
+      "objective_evaluations": 12
+    },
+    {
+      "architecture": "OFFGRID_PV_BESS_DG_H2",
+      "physical_pass": true,
+      "cyclic_pass": true,
+      "completed": true,
+      "objective_evaluations": 12
+    },
+    {
+      "architecture": "OFFGRID_PV_WT_BESS_DG_H2",
+      "physical_pass": true,
+      "cyclic_pass": true,
+      "completed": true,
+      "objective_evaluations": 12
+    }
+  ],
+  "warning": "Not scientific optimization findings"
+}

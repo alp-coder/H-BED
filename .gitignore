@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dll
+*.dylib
+*.nbc
+*.nbi
+.venv/
+venv/
+.env
+results/generated/
+*.tmp
+*.npz
+.DS_Store
+Thumbs.db
+*.zip

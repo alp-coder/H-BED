@@ -1,0 +1,7 @@
+{
+  "profile": "Smoke",
+  "population": 4,
+  "iterations": 2,
+  "publication": false,
+  "note": "Reduced optimizer budget; never substitute smoke results for the immutable research archive."
+}

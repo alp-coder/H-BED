@@ -1,0 +1,6 @@
+Full v6.1 original reference snapshot unavailable; source/profile and final archive verified separately
+all source/profile hashes match shipped package
+Counter({'hashes_verified': 700, 'cases': 100})
+Counter({'hashes_verified': 1400, 'cases': 200})
+Counter({'hashes_verified': 2100, 'cases': 300})
+Counter({'hashes_verified': 2366, 'cases': 338, 'refinement_runs': 180})

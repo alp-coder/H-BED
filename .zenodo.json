@@ -1,0 +1,11 @@
+{
+  "title": "Hydrogen Break-Even Distance (H-BED): Computational Reproducibility Pipeline",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Demirci, Alpaslan", "affiliation": "Yildiz Technical University"},
+    {"name": "Dagal, Idriss", "affiliation": "Istanbul Beykent University"}
+  ],
+  "description": "Computational implementation, hourly resource inputs, synthetic hydrogen demand, scenario protocols, validation, selected published numerical evidence, and figure/table reproduction for the associated H-BED study. The data file headers specify third-party resource terms; the proposed software license covers author-owned software only. The full raw research output archive is distributed separately.",
+  "keywords": ["hydrogen refueling station", "grid extension", "break-even distance", "techno-economic optimization", "reproducible research"]
+}

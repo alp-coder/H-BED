@@ -1,0 +1,17 @@
+PASS all 8760 raw UTC timestamps match
+PASS all H2 and TOU values/order unchanged
+PASS same +3 h cyclic shift, original values preserved
+PASS annual totals H2, PV, wind
+PASS three boundary rows explicitly mapped
+PASS research plan unchanged
+PASS GRID_H2 physical/feasible cyclic audit
+PASS GRID_PV_H2 physical/feasible cyclic audit
+PASS GRID_PV_H2 v6.2 deterministic resume
+PASS GRID_PV_H2 initial candidate retention
+PASS OFFGRID_PV_BESS_H2 physical/feasible cyclic audit
+PASS OFFGRID_PV_WT_BESS_H2 physical/feasible cyclic audit
+PASS OFFGRID_PV_BESS_DG_H2 physical/feasible cyclic audit
+PASS OFFGRID_PV_WT_BESS_DG_H2 physical/feasible cyclic audit
+PASS OFFGRID_PV_WT_BESS_DG_H2 v6.2 deterministic resume
+PASS OFFGRID_PV_WT_BESS_DG_H2 initial candidate retention
+ALL MERRA-2 VALIDATION CHECKS PASSED; engine=native

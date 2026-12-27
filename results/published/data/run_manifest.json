@@ -1,0 +1,38 @@
+{
+  "context": {
+    "version": "6.2.0-MERRA2-2025",
+    "quick": false,
+    "engine": "numba",
+    "population": 40,
+    "iterations": 300,
+    "source_sha256": {
+      "h2_model_v6.py": "3ccdf0822bf508d7bb6cd05945ea30d2251988da8a3cdf375544bfe7c1ee49f9",
+      "h2_dispatch_native.c": "90741af20a7c7f8b335dd27c609d88f20d6b356e917d403f085c3859612cd271",
+      "h2_scenarios_v6.py": "543f02bdf7196cef1fe23cfad629bf7e1f8c197c0348ea68b3ac6a3294f14de7",
+      "h2_optimize_v6.py": "3034cfe3e0c7ad409966f04d44667702fcc73daba0bfa8e93611caf1ac907dd0",
+      "hydrogen_grid_extension_v6.py": "5e98ba51c5578fd7bf036fb9f7ad0f46bf214928dfef885a169a937b693ffed4",
+      "h2_refine_v62.py": "c8c415e65da9871a2ab6472ddb947c243b832883331c56f9a08a6dd088e60aa4",
+      "h2_plan_v62.py": "2abf9197305736aab421dce2c3d682582052af3cb26554c6edf037c4c9c2cd1f",
+      "hydrogen_grid_extension_v6_2.py": "72170973e4c2deff1aa7c11d08f975df035c75704f028d8a3708e3047131ace6",
+      "run_merra2_2025.py": "aee63d2779c9011d33fa2eccd7d7dfd6260123e3df3ad7693d5d13b295c12b2f",
+      "prepare_merra2_inputs.py": "56b19e486a35e25afb93a14f3dbf7ee6e705b937d0e26ef848b72c54d4f3bf2c"
+    },
+    "profile_sha256": "92f0ab7b9ec68ffffbc58e733fc5a6e811eccabf6aeb8fbadc588f99c968c094",
+    "reference_sha256": {
+      "baseline_architecture_summary.csv": "d0e05056f455d195998df07f793343b6992d78b746f7482f286757c8550188c9",
+      "candidate_library.csv": "479122b0277c6c98199f511426b71a84e2455a733d5bc46b9a441da97357d535",
+      "distance_loss_hbed_brackets.csv": "0ef61949c15b648c34def6faa0dd56589daac5cdc2e1883ad07530dd1081bb0f",
+      "hbed_summary.csv": "ae7cc3910b8ee803e9c289dcc46365d0ef81ebce1460603966fa4e017f062b37",
+      "optimizer_benchmark_runs.csv": "0082cdad96b5c55db3fe98565bd120d6508e05d1b8d784db6f2c73e177a52da4",
+      "optimizer_benchmark_summary.csv": "44c6556d86fc8f3af88d2240178a00806c99cf19e5326df5b3ca62d405f510e9",
+      "paired_seed_hbed_summary.csv": "d7ef48df2797dd62125e61442277770454c1bf2688ed1bee844edfdcf1a6c216",
+      "provenance.json": "144cc01ab9521fef05926dfbdebcb65bb3bb2f4bd2b85b694ba045f8b31029c0",
+      "run_manifest.json": "5c4f99c3104371d3e09ff6d60bae5ba56fc5caadad7f4fec5d392e2c588cd0ff",
+      "scenario_status.csv": "8dae5560e11942929bf15f863681982ae2e349668bf202b84bbbd4cba2c2590e"
+    },
+    "targets_sha256": "9b3d328c301b6ec19229d7ec11a184cd3bc640310024fed9b078ec600086405b",
+    "mapping_sha256": "ff24feb786945c2ec1e3f371e575d0a5d11337bd7010eb64be6fbe26f5a27ad9",
+    "runs_sha256": "c63c5ad462343c7285c357ee9c5a9303dee9c1a8b0c34e6f4fe14087645c7a0d"
+  },
+  "description": "MERRA-2 2025 candidate-seeded refinement; new v6.1 reference on identical new inputs"
+}

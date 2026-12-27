@@ -1,0 +1,13 @@
+loss_per_km,gecc_usd_per_km,completed_points,feasible_comparison_points,sampled_points,lower_km,upper_km,sign_changes,status
+0.0002,8000,7,7,7,,,0,no_crossing_in_sampled_range
+0.0002,15000,7,7,7,,,0,no_crossing_in_sampled_range
+0.0002,25000,7,7,7,60.0,80.0,1,sampled_crossing_bracket
+0.0002,40000,7,7,7,40.0,60.0,1,sampled_crossing_bracket
+0.0005,8000,7,7,7,,,0,no_crossing_in_sampled_range
+0.0005,15000,7,7,7,,,0,no_crossing_in_sampled_range
+0.0005,25000,7,7,7,60.0,80.0,1,sampled_crossing_bracket
+0.0005,40000,7,7,7,40.0,60.0,1,sampled_crossing_bracket
+0.001,8000,7,7,7,,,0,no_crossing_in_sampled_range
+0.001,15000,7,7,7,,,0,no_crossing_in_sampled_range
+0.001,25000,7,7,7,60.0,80.0,1,sampled_crossing_bracket
+0.001,40000,7,7,7,40.0,60.0,1,sampled_crossing_bracket

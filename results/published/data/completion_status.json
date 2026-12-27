@@ -1,0 +1,14 @@
+{
+  "completed": true,
+  "mode": "RESEARCH",
+  "initial_candidates": 384,
+  "refinement_runs": 180,
+  "target_cases": 338,
+  "mappings": 642,
+  "final_pool_candidates": 564,
+  "initial_screen_evaluations": 18862,
+  "refinement_evaluations": 2167200,
+  "final_screen_evaluations": 27968,
+  "physical_audits_passed": 338,
+  "nested_checks_passed": 96
+}

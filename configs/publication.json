@@ -1,0 +1,10 @@
+{
+  "profile": "Research",
+  "resource": "Renewables.ninja MERRA-2, 2025, representative co-located site in Canakkale Province, Turkiye",
+  "hours": 8760,
+  "initial": {"population": 40, "iterations": 200, "seed": 42, "distinct_cases": 384, "mappings": 656},
+  "refinement": {"population": 40, "iterations": 300, "seeds": [42, 43, 44, 45, 46], "runs": 180},
+  "final": {"cases": 338, "mappings": 642, "candidate_pool": 564},
+  "benchmark": {"evaluations": 7920, "population": [20, 40, 60, 80], "seeds": [42,43,44,45,46]},
+  "note": "Read-only description of the exact plan. Settings, stochastic seeds and scenario values are defined in the archived engine. A fresh run may produce different best-found candidates."
+}

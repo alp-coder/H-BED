@@ -1,0 +1,63 @@
+[AUDIT] 100 complete hourly records
+[AUDIT] 200 complete hourly records
+[AUDIT] 300 complete hourly records
+{
+  "status": "PASS",
+  "profile": {
+    "hours": 8760,
+    "pv_annual_kwh_per_kwp": 1612.559,
+    "wind_annual_kwh_per_kw": 2377.736,
+    "demand_kg": 56565.61257283588,
+    "cyclic_boundary_hours": 3,
+    "demand_generator_max_error_kg": 0.0,
+    "profiles_sha256": "92f0ab7b9ec68ffffbc58e733fc5a6e811eccabf6aeb8fbadc588f99c968c094",
+    "status": "PASS"
+  },
+  "table_rows_reproduced": 10,
+  "final_cases": 338,
+  "feasible_cases": 314,
+  "diagnostic_cases": 24,
+  "baseline_hourly_rows": 52560,
+  "baseline_file_hashes": 42,
+  "baseline_maximum_residuals": {
+    "service_hourly": 3.552713678800501e-15,
+    "H2_hourly": 1.1368683772161603e-13,
+    "tank_continuity": 0.0,
+    "battery_continuity": 0.0,
+    "AC_hourly": 1.3642420526593924e-12,
+    "battery_hourly": 1.4551915228366852e-11,
+    "demand_totals": 1.6007106751203537e-10,
+    "served_totals": 1.7462298274040222e-10,
+    "unmet_totals": 3.552713678800501e-14,
+    "terminal_h2": 0.0,
+    "terminal_batt": 0.0,
+    "LOHS": 0.0,
+    "grid_cost": 1.0011717677116394e-08,
+    "co2": 1.862645149230957e-08,
+    "LCOH": 1.7763568394002505e-15
+  },
+  "full_archive": {
+    "cases": 338,
+    "hourly_rows": 2960880,
+    "case_file_hashes": 2366,
+    "refinement_histories": 180,
+    "maximum_residuals": {
+      "service_hourly": 3.552713678800504e-15,
+      "H2_hourly": 1.7053025658242404e-13,
+      "tank_continuity": 0.0,
+      "battery_continuity": 0.0,
+      "AC_hourly": 3.637978807091713e-12,
+      "battery_hourly": 2.1827872842550278e-11,
+      "demand_totals": 1.6007106751203537e-10,
+      "served_totals": 2.3283064365386963e-10,
+      "unmet_totals": 3.410605131648481e-12,
+      "terminal_h2": 4.0928080125013366e-07,
+      "terminal_batt": 0.0,
+      "LOHS": 0.0,
+      "grid_cost": 3.888271749019623e-08,
+      "co2": 5.3783878684043884e-08,
+      "LCOH": 1.4210854715202004e-14
+    }
+  },
+  "qualification": "The complete original first-stage reference byte snapshot is not available; final evidence, exported first-stage tables, source and profile hashes are verified independently."
+}

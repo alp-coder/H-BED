@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering\color{changeblue}
+\revcaption{Synthetic outage stress tests at GECC = 25 k\$/km.}
+\label{tab:outages}
+\small\singlespacing\setlength{\tabcolsep}{4pt}
+\begin{lrbox}{\outagetablebox}\begin{tabular}{@{}rlrrrl@{}}
+\toprule
+Outage (h) & Pattern & \makecell{$G_2$ LOHS\\(h)} & \makecell{$G_2$ unmet\\(\%)} & \makecell{H-BED\\(km)} & \makecell{Grid\\feasible} \\
+\midrule
+5 & Dispersed & 10 & 0.075 & 63.36 & Yes \\
+5 & Block & 10 & 0.089 & 63.37 & Yes \\
+10 & Dispersed & 10 & 0.167 & 63.27 & Yes \\
+10 & Block & 10 & 0.095 & 63.07 & Yes \\
+25 & Dispersed & 21 & 0.352 & -- & No \\
+25 & Block & 22 & 0.315 & -- & No \\
+50 & Dispersed & 44 & 0.660 & -- & No \\
+50 & Block & 41 & 0.584 & -- & No \\
+\bottomrule
+\end{tabular}\end{lrbox}
+\usebox{\outagetablebox}\par\smallskip\begin{minipage}{\wd\outagetablebox}\footnotesize\raggedright  Identical masks for both grid architectures; off-grid operation is unchanged. LOHS is computed from unmet hydrogen, not from outage duration. --: no grid candidate feasible.\end{minipage}
+\end{table}

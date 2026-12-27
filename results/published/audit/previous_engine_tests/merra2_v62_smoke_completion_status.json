@@ -1,0 +1,14 @@
+{
+  "completed": true,
+  "mode": "SMOKE_ONLY",
+  "initial_candidates": 340,
+  "refinement_runs": 180,
+  "target_cases": 338,
+  "mappings": 642,
+  "final_pool_candidates": 520,
+  "initial_screen_evaluations": 2086,
+  "refinement_evaluations": 2160,
+  "final_screen_evaluations": 4202,
+  "physical_audits_passed": 338,
+  "nested_checks_passed": 96
+}

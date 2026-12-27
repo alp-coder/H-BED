@@ -1,0 +1,18 @@
+name: H-BED validation
+on: [push, pull_request]
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements-minimal.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python run_pipeline.py verify
+      - run: python run_pipeline.py plan
+      - run: python run_pipeline.py reproduce --report-id ci
+      - run: python run_pipeline.py run --mode smoke --run-id ci --engine native --baseline-only --max-initial-cases 2
+      - run: python run_pipeline.py run --mode smoke --run-id ci --engine native --baseline-only

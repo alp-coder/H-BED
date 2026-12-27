@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering\color{changeblue}
+\revcaption{Matched-budget separate-seed optimizer trials (five seeds per setting, 7,920 evaluations per trial).}
+\label{tab:benchmark}
+\small\singlespacing\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{Xllrrrr}
+\toprule
+Architecture & Method & Particles & \makecell{Min\\(k\$/yr)} & \makecell{Mean\\(k\$/yr)} & \makecell{SD\\(k\$/yr)} & \makecell{Runtime\\(s)} \\
+\midrule
+$G_2$ & DE & 40 & 544.07 & 559.07 & 13.69 & 13.58 \\
+$G_2$ & PSO & 20 & 544.07 & 564.06 & 11.18 & 17.92 \\
+$G_2$ & PSO & 40 & 544.08 & 559.07 & 13.69 & 12.75 \\
+$G_2$ & PSO & 60 & 544.25 & 564.12 & 11.11 & 11.27 \\
+$G_2$ & PSO & 80 & 544.11 & 564.10 & 11.17 & 10.44 \\
+$O_4$ & DE & 40 & 726.71 & 728.43 & 1.00 & 13.75 \\
+$O_4$ & PSO & 20 & 724.17 & 727.09 & 2.10 & 17.39 \\
+$O_4$ & PSO & 40 & 725.82 & 728.66 & 2.65 & 12.59 \\
+$O_4$ & PSO & 60 & 726.39 & 736.36 & 15.74 & 11.03 \\
+$O_4$ & PSO & 80 & 730.23 & 732.95 & 1.78 & 10.78 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\begin{minipage}{0.98\textwidth}\footnotesize All trials found feasible candidates under the common two-design initialization policy. DE uses 40 individuals and PSO uses 20, 40, 60, or 80; runtime is machine-specific and includes computation and checkpointing. Results describe the tested implementations.\end{minipage}
+\end{table}

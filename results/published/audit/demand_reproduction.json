@@ -1,0 +1,8 @@
+{
+  "hours": 8760,
+  "annual_kg": 56565.61257283589,
+  "max_difference_kg": 7.105427357601002e-15,
+  "exact_within_1e_10": true,
+  "source": "legacy/H2_PV_load_generate_cover_ratio_original.py",
+  "note": "Synthetic 250-vehicle study profile: 167 Mirai, 83 Nexo, seed 42; assumed 45–70 km/day; 0.8 weekends, 1.15 winter consumption; hourly refill probability S2 and daily rescaling. Daily rescaling targets 155 kg if outside 150–160 kg and positive; scaling does not feed back into per-vehicle SOC. No field measurement claimed."
+}

@@ -1,0 +1,63 @@
+{
+  "hours": 8760,
+  "demand_kg": 56565.61257283588,
+  "pv_yield_kwh_per_kwp": 1612.559,
+  "wind_yield_kwh_per_kw": 2377.736,
+  "pv_daily_kwh_per_kwp": 4.417969863013699,
+  "wind_daily_kwh_per_kw": 6.514345205479452,
+  "pv_capacity_factor": 0.18408207762557077,
+  "wind_capacity_factor": 0.2714310502283105,
+  "pv_source_metadata": {
+    "units": {
+      "time": "UTC",
+      "electricity": "kW"
+    },
+    "params": {
+      "lat": "40.0549886",
+      "lon": "26.9278292",
+      "date_from": "2025-01-01",
+      "date_to": "2025-12-31",
+      "dataset": "merra2",
+      "header": "true",
+      "local_time": "false",
+      "capacity": "1",
+      "use_inverter": "true",
+      "system_loss": "0.1",
+      "tracking": "0",
+      "tilt": "35",
+      "azim": "180",
+      "raw": "false"
+    },
+    "gsee_version": "0.4.1",
+    "legacy_gsee": true
+  },
+  "wind_source_metadata": {
+    "units": {
+      "time": "UTC",
+      "electricity": "kW"
+    },
+    "params": {
+      "lat": "40.0549886",
+      "lon": "26.9278292",
+      "date_from": "2025-01-01",
+      "date_to": "2025-12-31",
+      "dataset": "merra2",
+      "header": "true",
+      "local_time": "false",
+      "capacity": "1",
+      "height": "80",
+      "turbine": "Vestas V90 3000",
+      "raw": "false"
+    }
+  },
+  "pv_original_sha256": "13721ad541e02cd69a1ac69df3e25b66e18492f8bd6741d4bf4eb0a3a9475d6a",
+  "wind_original_sha256": "07fdb9fb9a030f561be049019d0c3e777b89fc7264ac6777cc0441943a3db9f8",
+  "dataset": "Renewables.ninja MERRA-2 2025, both point profiles uncorrected (filenames supplied by author)",
+  "time_alignment": "Both UTC sequences cyclically rotated +3 hours to match model local-hour demand and tariff; source UTC hours are preserved in resource_time_mapping.csv. First three model hours use final three supplied UTC hours (representative cyclic year, not exact local calendar boundary). No other change.",
+  "normalization": "1 kW hourly average output = kWh over one hour per 1 kWp PV or 1 kW wind. No division by 1000; no additional PV derating.",
+  "demand_provenance": "Original 8760 synthetic H2-demand series retained, same hour order and values; not measurements.",
+  "tariff_provenance": "Original local-hour TOU tariff retained; no prices or costs modified.",
+  "historical_profiles_sha256": "1c88cfd565f2d5134e67f2d54797ffaccf18ca4d6e441cd26138d7b9284a125d",
+  "profiles_sha256": "92f0ab7b9ec68ffffbc58e733fc5a6e811eccabf6aeb8fbadc588f99c968c094",
+  "mapping_sha256": "ae89a57f9e1d277eba658e33e7e2262c187b8d56c4dff787b0595d41db04de8b"
+}

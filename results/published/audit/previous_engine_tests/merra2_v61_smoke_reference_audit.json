@@ -1,0 +1,8 @@
+{
+  "mode": "SMOKE_ONLY",
+  "verified_candidate_count": 340,
+  "mappings": 656,
+  "profile_sha256": "92f0ab7b9ec68ffffbc58e733fc5a6e811eccabf6aeb8fbadc588f99c968c094",
+  "audit": "340/340 fresh cases verified against new MERRA-2 inputs; all case hashes checked",
+  "note": "New reference generated from the new profile in this test, excluded from deliverable so the user gets a clean run."
+}

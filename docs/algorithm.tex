@@ -1,0 +1,41 @@
+\begin{algorithm}[htbp]
+\caption{Scenario-based HRS sizing and H-BED decision workflow}
+\label{alg:app_grid_hbed_workflow}
+\small\singlespacing
+\noindent\textbf{Require:} Hourly hydrogen demand $L_t$, PV profile $g^{\mathrm{PV}}_t$, wind profile $g^{\mathrm{WT}}_t$, grid price $p^{\mathrm{grid}}_t$, grid-assisted set $\mathcal A_{\mathrm{grid}}$, off-grid set $\mathcal A_{\mathrm{off}}$, distance set $\mathcal D$, GECC set $\mathcal G$, electricity price set $\mathcal P$\chg{, and scenario conditions $\theta$}.\\
+\textbf{Ensure:} Optimized architecture KPI values, cost breakdowns, reference architectures, and H-BED thresholds \chg{or non-comparability status}.
+\par\smallskip
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.00}
+\begin{tabularx}{\linewidth}{@{}r@{\hspace{.6em}}>{\raggedright\arraybackslash}X@{}}
+\AlgoLine{1}{0}{Read hourly demand, renewable resource, tariff, and component-cost data}
+\AlgoLine{2}{0}{Define candidate architectures, component symbols, and architecture-specific component masks}
+\AlgoLine{3}{0}{Set reliability thresholds $f_{\mathrm{unmet}}^{\max}$ and $LOHS^{\max}$\chg{, utilization bounds and emission ceilings}}
+\AlgoLine{4}{0}{\textbf{for each} \chg{initial scenario $\theta$ and} architecture $a\in\mathcal A_{\mathrm{grid}}\cup\mathcal A_{\mathrm{off}}$ \textbf{do}}
+\AlgoLine{5}{1}{Initialize PSO particles for decision vector $\mathbf{x}$}
+\AlgoLine{6}{1}{\textbf{for each} PSO iteration \textbf{do}}
+\AlgoLine{7}{2}{\textbf{for each} particle design \textbf{do}}
+\AlgoLine{8}{3}{Run the 8,760-hour operation simulation\chg{, repeating years until cyclic convergence or the iteration limit}}
+\AlgoLine{9}{3}{Update battery SOC, hydrogen tank level, grid purchase, diesel use, unmet H$_2$, and LOHS}
+\AlgoLine{10}{3}{Calculate EAC-based annual system cost, LCOH, CO$_2$, unmet H$_2$, and reliability indicators}
+\AlgoLine{11}{3}{Evaluate the \chg{feasibility-first score $F(\mathbf{x})$ from Eq.~(25) in the main text}}
+\AlgoLine{12}{2}{\textbf{end for}}
+\AlgoLine{13}{2}{Update personal-best and global-best designs\chg{, velocities and bounded positions}}
+\AlgoLine{14}{1}{\textbf{end for}}
+\AlgoLine{15}{1}{\chg{Retain the best-found design, KPI values and convergence history}}
+\AlgoLine{16}{0}{\textbf{end for}}
+\AlgoLine{17}{0}{\chg{\textbf{for each} selected refinement target \textbf{do}}}
+\AlgoLine{18}{1}{\chg{Re-evaluate eligible same-architecture designs under target conditions; run seeded PSO and targeted DE searches}}
+\AlgoLine{19}{0}{\chg{\textbf{end for}}}
+\AlgoLine{20}{0}{\chg{Assemble the common candidate pool, re-evaluate candidates under each applicable target, retain the least-cost feasible design or least-violation diagnostic, and perform full hourly re-simulation}}
+\AlgoLine{21}{0}{\textbf{for each} electricity price assumption $p\in\mathcal P$ \chg{and relevant scenario} \textbf{do}}
+\AlgoLine{22}{1}{\chg{Select the feasible grid and off-grid reference envelopes using Eqs.~(27) and (28) in the main text}}
+\AlgoLine{23}{1}{\chg{\textbf{if} either set has no feasible candidate \textbf{then} report undefined monetary parity}}
+\AlgoLine{24}{1}{\chg{\textbf{else} evaluate $\Delta C$ and H-BED for each GECC $g\in\mathcal G$ using Eq.~(30) in the main text for distance-independent losses; identify conditional extrapolation beyond $\mathcal D$}}
+\AlgoLine{25}{1}{\chg{For distance-varying losses, re-evaluate grid designs at $d\in\mathcal D$ for each $g\in\mathcal G$ and report sampled crossing brackets, where identified}}
+\AlgoLine{26}{1}{\chg{\textbf{end if}}}
+\AlgoLine{27}{0}{\textbf{end for}}
+\AlgoLine{28}{0}{\chg{Summarize technology-cost, discount-rate and other planning sensitivities}}
+\AlgoLine{29}{0}{Export global summaries, cost breakdowns, reliability indicators, and publication figures \chg{with reproducibility metadata}}
+\end{tabularx}
+\end{algorithm}
